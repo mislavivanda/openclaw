@@ -1,0 +1,19 @@
+docs/install/daytona.md
+  s_e9c6ccaf9667f0::t_078ca57f58f7d5 19,37,44-45,322-323,362-373
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "367ea5c4f6fdeb1c7f94a15aed36a5163fa4df93",
+  "prompts": {},
+  "sessions": {
+    "s_e9c6ccaf9667f0": {
+      "agent_id": {
+        "tool": "opencode",
+        "id": "ses_d331fcb20ffe6ZKNe1juQdbxEl",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Mislav Ivanda <mislavivanda454@gmail.com>"
+    }
+  }
+}
